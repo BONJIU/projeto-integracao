@@ -1,1 +1,1 @@
- print("Integração contínua iniciada!")
+print("Integração contínua iniciada!")
